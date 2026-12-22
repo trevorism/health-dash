@@ -61,11 +61,11 @@ dependencies {
 
     runtimeOnly("ch.qos.logback:logback-classic")
 
-    implementation 'com.trevorism:micronaut-utility-beans:2.1.1'
-    implementation 'com.trevorism:micronaut-ui-auth:1.1.0'
+    implementation 'com.trevorism:micronaut-utility-beans:2.3.0'
+    implementation 'com.trevorism:micronaut-ui-auth:1.3.0'
     implementation 'com.trevorism:event-client:0.1.1'
     implementation 'com.google.code.gson:gson:2.14.0'
-    implementation 'com.trevorism:datastore-client:4.1.0'
+    implementation 'com.trevorism:datastore-client:4.2.1'
 
     testImplementation 'com.trevorism:test-result-events:0.3.0'
     acceptanceImplementation 'io.cucumber:cucumber-groovy:6.10.4'
