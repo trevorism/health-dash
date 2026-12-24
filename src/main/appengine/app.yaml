@@ -1,6 +1,6 @@
 runtime: java25
 service: health-dash
-entrypoint: java -jar health-dash-all.jar
+entrypoint: java -XX:TieredStopAtLevel=1 -XX:AOTCache=app.aot -jar health-dash-all.jar
 automatic_scaling:
   max_concurrent_requests: 20
 handlers:
